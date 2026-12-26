@@ -1,0 +1,10 @@
+{
+  "name": "Remix Qholax Neo",
+  "description": "A dual-mode AI chat and live code workspace with a file editor, sandboxed preview, developer studio, and smart task router.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
